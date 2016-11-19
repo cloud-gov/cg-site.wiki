@@ -13,3 +13,4 @@ Any ideas about topics that would help the unfamiliar better understand the valu
 - How cloud.gov works helps industry (See https://docs.google.com/document/d/1omt8FET9xOtQpSx-gvjohdJYtTVl5X6-phDRJZEEPM0/edit)
 - On the FedRAMP process (See https://docs.google.com/document/d/15TBxVRH4pqKuqQRGIR_oCbKQCGyv0eFt5jSGoZcOR9M/edit)
 - additional chunks of drafted blog post content (See https://docs.google.com/document/d/13q9xP4f2L95aX5c701qdIaxBNWcY5lrMWwh73n5CxGo/edit)
+- Articles on how to meet specific FISMA controls using cloud.gov
